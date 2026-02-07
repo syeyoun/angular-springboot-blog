@@ -1,0 +1,59 @@
+<div>
+  <h1 class="text-center">{{post.title}}</h1>
+  <div class="flex justify-content-center gap-2">
+    <small *ngIf="post.createdBy">{{post.createdBy | userIdToName | async}}</small>
+<!--    <span>|</span>-->
+<!--    <small>{{post.createdDate | date:'HH:mm:ss dd/MM/yyyy'}}</small>-->
+  </div>
+  <div class="flex gap-1 justify-content-center mt-2 mb-4">
+    <p-tag *ngFor="let tag of post.tags" [value]="tag" [rounded]="true"></p-tag>
+  </div>
+
+  <hr>
+  <div class="ql-snow">
+    <div class="ql-editor m-auto col-12 lg:col-8" [innerHTML]="post.content"></div>
+  </div>
+
+  <hr>
+
+<!--  <app-like-button *ngIf="post.id" [postId]="post.id"></app-like-button>-->
+<!--</div>-->
+<!--<div class="post-container">-->
+<!--  <div class="post-header">-->
+<!--    <h1 class="post-title">{{post.title}}</h1>-->
+<!--    <div class="post-meta flex justify-content-center gap-3">-->
+<!--      <small class="meta-text" *ngIf="post.createdBy">{{post.createdBy | userIdToName | async}}</small>-->
+<!--      &lt;!&ndash; <small class="meta-text">{{post.createdDate | date:'MMM d, yyyy • HH:mm'}}</small> &ndash;&gt;-->
+<!--    </div>-->
+<!--    <div class="post-tags flex gap-2 justify-content-center mt-3 mb-4">-->
+<!--      <p-tag *ngFor="let tag of post.tags" [value]="tag" [rounded]="true" class="tag-custom"></p-tag>-->
+<!--    </div>-->
+<!--  </div>-->
+
+<!--  <div class="post-content glass-effect">-->
+<!--    <div class="ql-editor content-inner m-auto col-12 lg:col-8" [innerHTML]="post.content"></div>-->
+<!--  </div>-->
+
+<!--  <div class="post-footer flex justify-content-center mt-4">-->
+<!--    <app-like-button *ngIf="post.id" [postId]="post.id" class="like-btn"></app-like-button>-->
+<!--  </div>-->
+<!--</div>-->
+<!--<div class="post-container">-->
+<!--  <div class="post-header">-->
+<!--    <h1 class="post-title">{{post.title}}</h1>-->
+<!--    <div class="post-meta flex justify-content-center gap-3">-->
+<!--      <small class="meta-text" *ngIf="post.createdBy">{{post.createdBy | userIdToName | async}}</small>-->
+<!--    </div>-->
+<!--    <div class="post-tags flex gap-2 justify-content-center mt-3 mb-4">-->
+<!--      <p-tag *ngFor="let tag of post.tags" [value]="tag" [rounded]="true" class="tag-custom"></p-tag>-->
+<!--    </div>-->
+<!--  </div>-->
+
+<!--  <div class="post-content glass-effect">-->
+<!--    <div class="ql-editor content-inner m-auto col-12 lg:col-8" [innerHTML]="post.content"></div>-->
+<!--  </div>-->
+
+<!--  <div class="post-footer flex justify-content-center mt-4">-->
+<!--    <app-like-button *ngIf="post.id" [postId]="post.id" class="like-btn"></app-like-button>-->
+<!--  </div>-->
+</div>

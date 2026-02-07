@@ -1,0 +1,38 @@
+<!--<p-dataView #dv [value]="posts" [layout]="'grid'" [rows]="9" [paginator]="true">-->
+<!--  <ng-template pTemplate="header">-->
+<!--    <div class="flex justify-content-center mb-3">-->
+<!--      <h2 class="text-center text-4xl">FEEDS</h2>-->
+<!--    </div>-->
+<!--  </ng-template>-->
+<!--  <ng-template pTemplate="gridItem" let-post>-->
+<!--    <div class="col-12 sm:col-12 md:col-6 lg:col-6 xl:col-4 p-2">-->
+<!--      <app-post [post]="post" [canEdit]="false"></app-post>-->
+<!--    </div>-->
+<!--  </ng-template>-->
+<!--</p-dataView>-->
+
+
+
+<!-- <p-dataView [value]="posts" [layout]="'grid'" [rows]="8" [paginator]="true">
+  <ng-template pTemplate="header">
+  </ng-template>
+  <ng-template pTemplate="gridItem" let-post>
+    <div class="col-4 post-card">
+      <app-post [post]="post" [canEdit]="false"></app-post>
+    </div>
+  </ng-template>
+</p-dataView> -->
+
+<div class="feed-container">
+  <p-dataView [value]="posts" [layout]="'grid'" [rows]="8" [paginator]="true">
+    <ng-template pTemplate="header">
+    </ng-template>
+    <ng-template pTemplate="gridItem" let-post>
+      <div class="col-4 post-card">
+        <app-post [post]="post" [canEdit]="false"></app-post>
+      </div>
+    </ng-template>
+  </p-dataView>
+</div>
+
+

@@ -1,0 +1,37 @@
+// .navbar {
+//     display: flex;
+//     justify-content: space-between;
+//     align-items: center;
+//     padding: 1rem 2rem;
+//     background: rgba(31, 42, 68, 0.95);
+//     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  
+//     .nav-logo {
+//       font-size: 1.5rem;
+//       color: #fff;
+//       text-decoration: none;
+//     }
+  
+//     .nav-links {
+//       display: flex;
+//       gap: 1rem;
+  
+//       .p-button {
+//         color: #fff;
+//         &:hover {
+//           background: rgba(20, 184, 166, 0.2);
+//         }
+//       }
+//     }
+//   }
+
+.p-button, .p-button.p-button-outlined {
+    background: transparent !important;
+    border-color: #93c5fd !important;
+    color: #93c5fd !important;
+  }
+  .p-button:hover, .p-button.p-button-outlined:hover {
+    background: #4b5563 !important;
+    color: #ffffff !important;
+    border-color: #4b5563 !important;
+  }

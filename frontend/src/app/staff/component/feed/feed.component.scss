@@ -1,0 +1,113 @@
+/* Quill 에디터 스타일 */
+:host ::ng-deep {
+    /* PrimeNG의 기본 툴바 숨기기 */
+    .p-editor-container .p-editor-toolbar {
+      display: none !important;
+    }
+  
+    /* Quill 툴바 스타일 */
+    .quill-editor .ql-toolbar.ql-snow {
+      z-index: 1000; /* PrimeNG 대화상자와의 z-index 충돌 방지 */
+      display: flex !important;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      background: #fff;
+      border: 1px solid #ccc;
+      padding: 8px; /* 패딩 증가로 여유 공간 확보 */
+      white-space: nowrap;
+      align-items: center; /* 버튼 수직 정렬 */
+      gap: 8px; /* 버튼 간 간격 추가 */
+    }
+  
+    .quill-editor .ql-container.ql-snow {
+      border: 1px solid #ccc;
+      min-height: 320px;
+    }
+  
+    .quill-editor .ql-editor {
+      min-height: 280px;
+      font-size: 14px;
+    }
+  
+    /* 툴바 버튼 스타일 */
+    .ql-toolbar .ql-formats {
+      display: flex;
+      align-items: center;
+      gap: 4px; /* 버튼 그룹 내 간격 */
+      margin-right: 8px;
+    }
+  
+    .ql-toolbar button,
+    .ql-toolbar .ql-picker {
+      width: 32px; /* 버튼 크기 증가 */
+      height: 32px;
+      min-width: 32px; /* 최소 너비 보장 */
+      padding: 4px;
+      box-sizing: border-box;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+  
+    .ql-toolbar .ql-picker .ql-picker-label,
+    .ql-toolbar .ql-picker .ql-picker-item {
+      font-size: 14px;
+      padding: 0 4px;
+    }
+  
+    .ql-picker, .ql-icon-picker, .ql-action, .ql-remove {
+      display: inline-flex !important;
+      visibility: visible !important;
+    }
+  
+    /* 스크롤바 스타일 */
+    .ql-toolbar::-webkit-scrollbar {
+      height: 8px;
+    }
+  
+    .ql-toolbar::-webkit-scrollbar-thumb {
+      background: #ccc;
+      border-radius: 4px;
+    }
+  }
+  
+  /* PrimeNG 대화상자 스타일 */
+  .p-dialog {
+    max-width: 900px;
+    width: 80vw;
+  }
+  
+  /* 반응형 디자인 */
+  @media (max-width: 600px) {
+    .quill-editor .ql-toolbar.ql-snow {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 4px; /* 모바일에서 간격 축소 */
+    }
+  
+    .ql-toolbar button,
+    .ql-toolbar .ql-picker {
+      width: 28px;
+      height: 28px;
+      min-width: 28px;
+    }
+  
+    .p-dialog {
+      max-width: 100%;
+    }
+  }
+
+// .dialog-content-glass {
+//   background: rgba(255, 255, 255, 0.05);
+//   backdrop-filter: blur(10px);
+//   border-radius: 16px;
+//   border: 1px solid rgba(255, 255, 255, 0.1);
+//   color: #fff;
+// }
+::ng-deep .p-dialog .p-dialog-content {
+  background: rgba(255, 255, 255, 0.05) !important;
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+}

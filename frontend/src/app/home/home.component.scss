@@ -1,0 +1,75 @@
+.home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1f2a44, #2c3e50);
+    color: #fff;
+  }
+  
+  .hero-section {
+    text-align: center;
+    padding: 3rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    border: 10px solid rgba(255, 255, 255, 0.8); /* 흰 테두리, 약간 투명 */
+  
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+  
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      color: rgba(255, 255, 255, 0.8);
+    }
+  
+    .menu-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+
+      .p-button.p-button-outlined {
+        background: transparent !important;
+        border-color: #93c5fd !important;
+        color: #93c5fd !important;
+      }
+      .p-button.p-button-outlined:hover {
+        background: #4b5563 !important;
+        color: #ffffff !important;
+        border-color: #4b5563 !important;
+      }
+  
+      .p-button {
+        background: transparent;
+        border-color: #14b8a6;
+        color: #14b8a6;
+        border-radius: 8px;
+        padding: 0.75rem 2rem;
+        transition: all 0.3s;
+
+
+
+  
+        &:hover {
+          background: #14b8a6;
+          color: #fff;
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+
+  .p-button.p-button-outlined {
+  background: transparent !important;
+  border-color: #93c5fd !important;
+  color: #93c5fd !important;
+}
+.p-button.p-button-outlined:hover {
+  background: #4b5563 !important;
+  color: #ffffff !important;
+  border-color: #4b5563 !important;
+}
